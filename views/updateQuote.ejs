@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <%- include("partials/head.ejs") %>
+    <title> Update Quote</title>
+</head>
+<body>
+    <h1> Update Quote </h1>
+
+    <form action="/updateQuote" method="POST">
+        <input type="hidden" name="quoteId" value="<%= quoteInfo[0].quoteId %>">
+        Quote: 
+        <textarea name="quote"><%=quoteInfo[0].quote%></textarea>
+        <br>
+
+        Author: <%=quoteInfo[0].authorId%>
+        <select name="authorId">
+            <% for (let i of authors) { %>
+                <option value ="<%=i.authorId%>"
+                    <% if (i.authorId == quoteInfo[0].authorId) { %>
+                    selected 
+                    <% } %>
+                <%=i.firstName%> <%=i.lastName%></option>
+            <% } %>
+        </select>
+        <br>
+
+        Category: <%=quoteInfo[0].category%>
+        <select name="category">
+            <option> Motivational </option>
+            <option> Happy </option>
+            <option> Sad </option>
+            <option> Freedom </option>
+        </select>
+
+        <br>
+
+        <button> Add Quote </button>
+    </form>
+
+    <%- include("partials/footer.ejs") %>
+
+</body>
+</html>

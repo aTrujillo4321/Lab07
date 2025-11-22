@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <%- include("partials/head.ejs") %>
+    <title> Famous Quotes - Admin Section </title>
+</head>
+<body>
+   <%- include("partials/nav.ejs") %>
+    <h1> Famous Quotes - Admin Section </h1>
+
+    <form action="/addAuthor">
+       <button> New Author </button>
+    </form>
+
+    <br>
+
+    <form action="/addQuote">
+       <button> New Quote </button>
+    </form>
+
+    <br>
+
+    <form action="/authors">
+       <button> All authors </button>
+    </form>
+
+    <br>
+
+    <form action="/quotes">
+       <button> All quotes </button>
+    </form>
+
+    <%- include("partials/footer.ejs") %>
+</body>
+</html>

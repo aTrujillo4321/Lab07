@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <%- include("partials/head.ejs") %>
+    <title> Add Author </title>
+</head>
+<body>
+    <%- include("partials/nav.ejs") %>
+    <h1> Adding New Author </h1>
+    
+    <form action="/addAuthor" method="POST">
+        First Name: <input type="text" name="fn">
+        <br>
+
+        Last Name: <input type="text" name="ln">
+        <br>
+
+        Date of Birth: <input type="date" name="dob">
+        <br>
+
+        Date of Death: <input type="date" name="dod">
+        <br>
+
+        Sex:
+        <label> 
+            <input type="radio" name="sex" value="M"> M 
+        </label>
+        <label>
+            <input type="radio" name="sex" value="F"> F
+        </label>
+        <br>
+
+        Profession:
+        <input type="text" name="profession">
+        <br>
+
+        Country:
+        <input type="text" name="country">
+        <br>
+        
+        Biography: 
+        <textarea name="biography"></textarea>
+        <br>
+        Picture:
+        <textarea name="portrait"></textarea>
+        <br>
+        <button> Add Author </button>
+    </form>
+    
+    <%- include("partials/footer.ejs") %>
+</body>
+</html>
